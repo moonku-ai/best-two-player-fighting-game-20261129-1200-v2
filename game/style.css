@@ -1,0 +1,31 @@
+* { box-sizing: border-box; }
+html, body { margin: 0; padding: 0; background: #0d0918; }
+body {
+  font-family: "Trebuchet MS", "Segoe UI", sans-serif;
+  color: #f2ead9;
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+#wrap { width: min(1280px, 100vw); }
+#game {
+  display: block;
+  width: 100%;
+  height: auto;
+  background: #1b1440;
+  touch-action: none;
+  user-select: none;
+  cursor: pointer;
+}
+#help {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px 24px;
+  justify-content: center;
+  padding: 10px 12px;
+  font-size: 13px;
+  color: #9d93b5;
+  background: #140e24;
+}
+#help b { color: #ffb347; }
